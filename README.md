@@ -143,14 +143,6 @@ My primary interests include full-stack development, backend engineering, mobile
 </p>
 ---
 
-## GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SrujanShetty0007&theme=darkhub&no-frame=true&margin-w=8" />
-</p>
-
----
-
 ## Let's Connect
 
 I'm interested in collaborating with developers, designers, founders, and teams working on meaningful technology.
